@@ -1,0 +1,6 @@
+{
+  "name": "atlas-polygon-proxy",
+  "version": "1.0.0",
+  "description": "Secure Polygon.io proxy for ATLAS trading dashboard",
+  "private": true
+}
